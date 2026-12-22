@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../2025.1/Vivado/data/rsb/busdef" \
+"../../../../counters.srcs/sources_1/new/syn_counter.v" \
+"../../../../counters.srcs/sources_1/new/asyn_counter.v" \
+"../../../../counters.srcs/sim_1/new/tb_asyn_counter.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

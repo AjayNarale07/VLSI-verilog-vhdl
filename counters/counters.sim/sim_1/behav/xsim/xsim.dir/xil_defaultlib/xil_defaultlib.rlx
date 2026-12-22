@@ -1,0 +1,8 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/VLSI_AJ/counters/counters.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+D:/VLSI_AJ/counters/counters.srcs/sim_1/new/tb_asyn_counter.v,1792403065,verilog,,,,tb_asyn_counter,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+D:/VLSI_AJ/counters/counters.srcs/sources_1/new/asyn_counter.v,1792385863,verilog,,D:/VLSI_AJ/counters/counters.srcs/sim_1/new/tb_asyn_counter.v,,asyn_counter,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+D:/VLSI_AJ/counters/counters.srcs/sources_1/new/syn_counter.v,1792404735,verilog,,D:/VLSI_AJ/counters/counters.srcs/sources_1/new/asyn_counter.v,,sync_counter,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,

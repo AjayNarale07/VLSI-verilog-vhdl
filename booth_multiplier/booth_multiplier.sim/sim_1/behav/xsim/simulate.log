@@ -1,0 +1,15 @@
+Time resolution is 1 ps
+PASS: A=3 B=2 P=6
+PASS: A=4 B=3 P=12
+PASS: A=-3 B=2 P=-6
+PASS: A=3 B=-2 P=-6
+PASS: A=-3 B=-2 P=6
+PASS: A=7 B=7 P=49
+PASS: A=-8 B=1 P=-8
+PASS: A=-8 B=-1 P=8
+PASS: A=0 B=5 P=0
+PASS: A=5 B=0 P=0
+PASS: A=7 B=-8 P=-56
+PASS: A=-8 B=-8 P=64
+ALL TEST CASES PASSED
+$finish called at time : 120 ns : File "D:/VLSI_AJ/booth_multiplier/booth_multiplier.srcs/sim_1/new/booth_multiplier_tb.v" Line 55

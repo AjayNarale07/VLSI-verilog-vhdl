@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Oct 19 12:22:55 2026
+# Process ID         : 25112
+# Current directory  : D:/VLSI_AJ/counters/counters.runs/impl_1
+# Command line       : vivado.exe -log asyn_counter.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source asyn_counter.tcl -notrace
+# Log file           : D:/VLSI_AJ/counters/counters.runs/impl_1/asyn_counter.vdi
+# Journal file       : D:/VLSI_AJ/counters/counters.runs/impl_1\vivado.jou
+# Running On         : LAPTOP-KRBK4PDR
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency      : 3110 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16782 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 21077 MB
+# Available Virtual  : 11091 MB
+#-----------------------------------------------------------
+source asyn_counter.tcl -notrace
