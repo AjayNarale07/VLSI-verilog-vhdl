@@ -1,0 +1,5 @@
+*.v linguist-language=Verilog
+*.vh linguist-language=Verilog
+*.sv linguist-language=SystemVerilog
+*.vhd linguist-language=VHDL
+*.vhdl linguist-language=VHDL
