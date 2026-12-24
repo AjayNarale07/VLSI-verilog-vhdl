@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Dec 24 14:58:12 2026
+# Process ID         : 15836
+# Current directory  : E:/coding/vivado_main/VLSI_AJ/fifo_memory/or_gate/or_gate.runs/impl_1
+# Command line       : vivado.exe -log or_gate.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source or_gate.tcl -notrace
+# Log file           : E:/coding/vivado_main/VLSI_AJ/fifo_memory/or_gate/or_gate.runs/impl_1/or_gate.vdi
+# Journal file       : E:/coding/vivado_main/VLSI_AJ/fifo_memory/or_gate/or_gate.runs/impl_1\vivado.jou
+# Running On         : Ajay
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency      : 3110 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16782 MB
+# Swap memory        : 3368 MB
+# Total Virtual      : 20150 MB
+# Available Virtual  : 2484 MB
+#-----------------------------------------------------------
+source or_gate.tcl -notrace
